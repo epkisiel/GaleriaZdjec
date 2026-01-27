@@ -8,5 +8,9 @@
             InitializeComponent();
         }
 
+        private void OnImageClicked(object sender, TappedEventArgs e)
+        {
+            DisplayAlert("Kliknięto obraz","","Zamknj");
+        }
     }
 }

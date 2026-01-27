@@ -36,42 +36,74 @@
                     <BoxView
                         BackgroundColor="Red"
                         WidthRequest="100"
-                        HeightRequest="100" />
+                        HeightRequest="100" >
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
 
                     <BoxView
                         BackgroundColor="Blue"
                         WidthRequest="100"
-                        HeightRequest="100"/>
-                    
+                        HeightRequest="100">
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
+
                     <BoxView
                         BackgroundColor="Green"
                         WidthRequest="100"
-                        HeightRequest="100"/>
+                        HeightRequest="100">
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
                     
                     <BoxView
                         BackgroundColor="Yellow"
                         WidthRequest="100"
-                        HeightRequest="100"/>
+                        HeightRequest="100">
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
 
                     <BoxView
                         BackgroundColor="Orange"
                         WidthRequest="100"
-                        HeightRequest="100"/>
+                        HeightRequest="100">
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
 
                     <BoxView
                         BackgroundColor="Violet"
                         WidthRequest="100"
-                        HeightRequest="100"/>
+                        HeightRequest="100">
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
 
                     <BoxView
                         BackgroundColor="Pink"
                         WidthRequest="100"
-                        HeightRequest="100"/>
+                        HeightRequest="100">
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
                     
                     <BoxView
                         BackgroundColor="Brown"
                         WidthRequest="100"
-                        HeightRequest="100"/>
+                        HeightRequest="100">
+                        <BoxView.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnImageClicked"/>
+                        </BoxView.GestureRecognizers>
+                    </BoxView>
 
                 </FlexLayout>
 
